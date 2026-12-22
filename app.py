@@ -6,7 +6,11 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🎬 кино тайм 145")
+<<<<<<< HEAD
+st.title("🎬 кино тайм 14587")
+=======
+st.title("🎬 кино тайм саламаликкум")
+>>>>>>> c08baced6e7b9d2012c8d5651ce986911a95f891
 st.write("Фильмдер әлеміне қош келдіңіз!")
 
 search = st.text_input("Фильм атауын іздеу")
