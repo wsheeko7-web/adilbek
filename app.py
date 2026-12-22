@@ -6,7 +6,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("🎬 Movie Finder")
+st.title("🎬 кино тайм")
 st.write("Фильмдер әлеміне қош келдіңіз!")
 
 search = st.text_input("Фильм атауын іздеу")
