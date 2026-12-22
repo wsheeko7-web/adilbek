@@ -17,7 +17,7 @@ genre = st.selectbox(
 )
 
 movies = [
-    {"name": "Interstellar", "genre": "Фантастика", "rating": 8.7},
+    {"name": "Interstellar", "genre": "колик", "rating": 8.7},
     {"name": "Titanic", "genre": "Драма", "rating": 7.9},
     {"name": "Home Alone", "genre": "Комедия", "rating": 7.7},
     {"name": "The Conjuring", "genre": "Ужас", "rating": 7.5}
